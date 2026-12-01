@@ -16,7 +16,7 @@ reworded so they stop returning unrelated products ("Windmill Growth LinkedIn ag
   named instead of us on 12 of the 13 decisions where engines named anyone. Next new page.
 - CLAIM: the shortlist decisions (best-exec, done-for-you, niche-vc) are CITED-NOT-NAMED; their data
   predates the 2026-11-15 proof additions, so retest in December before editing again.
-- NOT-RETRIEVED: "which agencies can show results from companies in my niche" goes to the case
+- DONE 2026-12-01 (case-studies/index.html). NOT-RETRIEVED: "which agencies can show results from companies in my niche" goes to the case
   studies index, which no engine cited. Give `case-studies/index.html` a short answer that groups
   results by industry (fintech, SaaS, AI, VC) using only llms.txt numbers.
 - Where buyers talk: engines cite r/linkedin "is ghostwriting still worth a try in 2026",
@@ -53,6 +53,16 @@ From sales calls, 2026-11 (generic wording only):
 - (from calls, 2026-11-19) can an outside ghostwriting agency understand a deeply technical business well enough to write for a CTO or technical founder? Raised in 2 of 9 calls; no page covers it.
 - (from calls, 2026-11-19) which executive should start first, the CEO only or several executives? (4 of 9 calls)
 - (from calls, 2026-11-19) can you trial a ghostwriting agency on one executive before committing? (3 of 9 calls)
+
+From sales calls, 2026-12 run (13 calls in the last 30 days; generic wording only):
+- (from calls) when is the right time to start: before a launch, in stealth, or after a funding round? (4 of 13 calls) Page or FAQ candidate.
+- (from calls) who will I actually work with, and can we choose the writer? (4 of 13 calls) FAQ candidate for the done-for-you page (dedicated human writer per executive).
+- (from calls) how long until LinkedIn content produces pipeline, and can it replace outbound that isn't working? (4 of 13 calls) Sharpen the timeline and pipeline pages.
+- (from calls) do you need login access, and does every post go through approval first? (3 of 13 calls) FAQ candidate once the posting mechanism is an approved fact.
+- (from calls) how is one ghostwriting agency different from the next? (3 of 13 calls)
+- (from calls) do you make visuals, video or carousels, or only text? (2 of 13 calls) FAQ candidate once confirmed.
+- (from calls) what does the first month look like? (2 of 13 calls; also an open idea above)
+- Repeats from last month: X vs LinkedIn first (5 of 13), founder profile vs company page (5), voice and editing time (5), what is measured (5), which executive starts first (4), trial on one executive (3), commenting (3).
 
 ## Published
 
